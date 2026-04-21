@@ -11,7 +11,7 @@ export default function WhatsAppButton() {
     return () => clearTimeout(timer);
   }, []);
 
-  const phoneNumber = "9711467375"; 
+  const phoneNumber = "7618550475"; 
   const message = encodeURIComponent(
     "Hello MRGC Team, I am interested in your consultancy services. Could we discuss this further?"
   );

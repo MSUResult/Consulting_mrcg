@@ -52,21 +52,21 @@ export default async function ContactPage() {
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-[var(--color-primary)] font-bold">📍</div>
               <div>
                 <p className="font-bold">Our Office</p>
-                <p className="text-gray-600">SupremeWork, Second floor, Eros City Square Mall, Sector 49, Gurugram, Haryana 122018</p>
+                <p className="text-gray-600">Na.N</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-[var(--color-primary)] font-bold">📞</div>
               <div>
                 <p className="font-bold">Phone</p>
-                <p className="text-gray-600">+91 9711467375</p>
+                <p className="text-gray-600">+91 </p>
               </div>
             </div>
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-[var(--color-primary)] font-bold">✉️</div>
               <div>
                 <p className="font-bold">Email</p>
-                <p className="text-gray-600">director@mrgcindia.com</p>
+                <p className="text-gray-600"></p>
               </div>
             </div>
           </div>
