@@ -52,14 +52,14 @@ export default async function ContactPage() {
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-[var(--color-primary)] font-bold">📍</div>
               <div>
                 <p className="font-bold">Our Office</p>
-                <p className="text-gray-600">Na.N</p>
+                <p className="text-gray-600"></p>
               </div>
             </div>
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-[var(--color-primary)] font-bold">📞</div>
               <div>
                 <p className="font-bold">Phone</p>
-                <p className="text-gray-600">+91 </p>
+                <p className="text-gray-600">+91</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
@@ -72,7 +72,7 @@ export default async function ContactPage() {
           </div>
 
           <div className="mt-12">
-            <a href="https://wa.me/9711467375" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-md font-bold shadow-md hover:bg-green-600 transition">
+            <a href="https://wa.me/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-md font-bold shadow-md hover:bg-green-600 transition">
               Chat on WhatsApp
             </a>
           </div>
